@@ -990,6 +990,10 @@
          font-size: 2rem;
      }
 
+     .badge-text{
+        padding-bottom: 15px;
+     }
+
      /* Hero Two (The 3 boxes) */
      .hero-two {
          height: auto;
