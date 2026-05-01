@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TheFirm</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  
+  <!-- Navbar -->
+  <nav class="reveal">
+    <div class="logo">TheFirm<span>.</span></div>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Cases</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-contact">Get in Touch</button>
+
+      <!-- Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Cases</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li><button class="btn-contact">Get in Touch</button></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero reveal">
+
+    <!-- Left: Service Cards -->
+    <div class="cards-area">
+
+      <!-- Decorative -->
+      <div class="deco-circle c1"></div>
+      <div class="deco-circle c2"></div>
+      <div class="grid-lines"></div>
+
+      <!-- Card: Coaching -->
+      <div class="card card-coaching reveal delay-1" data-drag>
+        <img src="images/coaching.png" alt="coaching_img" class="card-icon" />
+      </div>
+
+      <!-- Card: Digital Partner -->
+      <div class="card card-digital reveal delay-2" data-drag>
+        <img src="images/Group 13@2x.png" alt="Group 13" class="card-icon" />
+      </div>
+
+      <!-- Card: SEO -->
+      <div class="card card-seo reveal delay-3" data-drag>
+        <img src="images/seo.png" alt="seo_img" class="card-icon" />
+      </div>
+
+    </div>
+
+    <!-- Right: Hero Text -->
+    <div class="hero-text">
+      <h1 class="reveal delay-1">
+        Perfect Solution for<br />
+        Your <span>Bussiness</span>
+      </h1>
+      <p class="reveal delay-2">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+        when an unknown printer took a galley of type and scrambled it to make a type
+        specimen book. It has survived not only five centuries,
+      </p>
+      <button class="btn-read reveal delay-3">Read More</button>
+    </div>
+
+  </section>
+
+
+  <section class="hero-two reveal delay-1">
+    <div class="demo-box">
+      <div>
+        <img src="./images/Rectangle 64.png" alt="coaching_images">
+      </div>
+      <div>
+        <span class="lorem_title">Coaching</span>
+        <p class="lorem_text">
+          Lorem Ipsum is simply text of the printing and typesetting industry.
+          make a type specimen.
+        </p>
+
+        <div>
+          <button class="btn-read">Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-box">
+      <div>
+        <img src="./images/Rectangle 63.png" alt="coaching_images">
+      </div>
+      <div>
+        <span class="lorem_title">Digital Partner</span>
+        <p class="lorem_text">
+          Lorem Ipsum is simply text of the printing and typesetting industry.
+          make a type specimen.
+        </p>
+
+        <div>
+          <button class="btn-read" style="background-color: #F5C518;">Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-box">
+      <div>
+        <img src="./images/Rectangle 65.png" alt="coaching_images">
+      </div>
+      <div>
+        <span class="lorem_title">SEO</span>
+        <p class="lorem_text">
+          Lorem Ipsum is simply text of the printing and typesetting industry.
+          make a type specimen.
+        </p>
+
+        <div>
+          <button class="btn-read">Read More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero-three" id="solutions">
+
+    <!-- Row 1: text left / image right -->
+    <div class="sol-section reveal">
+      <div class="sol-blob"></div>
+      <div class="sol-text">
+        <span class="sol-tag">Service 01</span>
+        <h2>Coaching</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry's standard dummy text ever since the 1500s, when an unknown printer took.</p>
+      </div>
+      <!-- <div class="sol-img-wrap">
+        <img src="/images/Rectangle 64.png" alt="Coaching" />
+      </div> -->
+      <div class="section-image" data-reveal>
+        <div class="img-wrapper">
+          <img src="/images/Rectangle 64.png" alt="Coaching session" />
+          <div class="float-badge">
+            <div class="badge-icon"></div>
+            <div class="badge-text">
+              <strong>500+ Sessions</strong>
+              <span>Coaching worldwide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: image left / text right -->
+    <div class="sol-section reverse reveal">
+      <div class="sol-blob"></div>
+      <div class="sol-text">
+        <span class="sol-tag">Service 02</span>
+        <h2>Digital Partner</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry's standard dummy text ever since the 1500s, when an unknown printer took.</p>
+      </div>
+      <!-- <div class="sol-img-wrap">
+        <img src="/images/Rectangle 63.png" alt="Digital Partner" />
+      </div> -->
+      <div class="img-wrapper">
+        <img src="/images/Rectangle 63.png" alt="Coaching session" />
+        <div class="float-badge">
+          <div class="badge-icon"></div>
+          <div class="badge-text">
+            <strong>Trusted Partner</strong>
+            <span>200+ brands served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 3: text left / image right -->
+    <div class="sol-section reveal">
+      <div class="sol-blob"></div>
+      <div class="sol-text">
+        <span class="sol-tag">Service 03</span>
+        <h2>SEO</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+          industry's standard dummy text ever since the 1500s, when an unknown printer took.</p>
+      </div>
+      <!-- <div class="sol-img-wrap">
+        <img src="/images/Rectangle 65.png" alt="SEO" />
+      </div> -->
+      <div class="img-wrapper">
+        <img src="/images/Rectangle 65.png" alt="Coaching session" />
+        <div class="float-badge">
+          <div class="badge-icon"></div>
+          <div class="badge-text">
+            <strong>Highest Rating</strong>
+            <span>4.9/5 stars</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section reveal delay-2">
+    <div class="t-section">
+      <h2 class="t-heading">Our <em>Testimonials</em></h2>
+
+      <div class="t-avatars" id="avatars"></div>
+
+      <p class="t-quote" id="tQuote"></p>
+      <p class="t-name" id="tName"></p>
+
+      <div class="t-dots" id="dots"></div>
+    </div>
+  </section>
+
+
+  <footer class="reveal delay-1">
+    <div class="footer_logo">
+      <img src="/images/Group 48.png" alt="Logo">
+    </div>
+
+    <div class="footer_links_wrap">
+      <ul class="nav-links-two">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Solutions</a></li>
+        <li><a href="#">Cases</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer_links_wrap_two">
+      <ul class="nav-links-two">
+        <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+        <li><a href="#"><i class="bi bi-twitter"></i></a></li>
+        <li><a href="#"><i class="bi bi-chat-dots"></i></a></li>
+        <li><a href="#"><i class="bi bi-linkedin"></i></a></li>
+        <li><a href="#"><i class="bi bi-pinterest"></i></a></li>
+      </ul>
+    </div>
+
+    <div class="copyright">
+      <p>Copyrights &copy; 2020 Thefirm. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
