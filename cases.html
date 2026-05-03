@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cases-Page</title>
+    <link rel="stylesheet" href="cases.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#" class="logo"><img src="./images/logo.png" alt="Logo"></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#" class="active">Cases</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#" class="btn-primary">Get in Touch</a></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    </nav>
+
+    <section class="hero reveal">
+        <div class="hero-content">
+            <h1>Our Research &<br>Case Studies</h1>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                industry's standard dummy.</p>
+            <a href="#" class="btn-primary">Get in Touch</a>
+        </div>
+        <div class="hero-image">
+            <img src="./images/firstpic.png" alt="Team meeting presentation">
+        </div>
+    </section>
+
+    <section class="cases-section container">
+        <h2 class="section-title reveal">Our <span>Cases</span></h2>
+
+        <div class="filter-wrapper reveal">
+            <div class="timeline-scroll">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <span class="dot"></span>
+                    <button class="filter-btn" data-filter="all">Show All</button>
+                </div>
+                <div class="timeline-item active">
+                    <span class="dot"></span>
+                    <button class="filter-btn" data-filter="coaching">Coaching</button>
+                </div>
+                <div class="timeline-item">
+                    <span class="dot"></span>
+                    <button class="filter-btn" data-filter="digital">Digital Partners</button>
+                </div>
+                <div class="timeline-item">
+                    <span class="dot"></span>
+                    <button class="filter-btn" data-filter="seo">SEO</button>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search" id="searchInput">
+                <img src="./images/searchicon.png" alt="">
+            </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+            <!-- Example Card -->
+            <div class="case-card reveal" data-category="coaching">
+                <img src="./images/firstfirst.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <!-- Duplicate as needed for other images -->
+            <div class="case-card reveal active-card" data-category="coaching">
+                <img src="./images/firstsecond.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-yellow">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal active-card" data-category="coaching">
+                <img src="./images/firstthird.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal active-card" data-category="coaching">
+                <img src="./images/secondfirst.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal" data-category="digital">
+                <img src="./images/secondsecond.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal" data-category="coaching">
+                <img src="./images/secondthird.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <!-- Duplicate as needed for other images -->
+            <div class="case-card reveal active-card" data-category="coaching">
+                <img src="./images/thirdfirst.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal" data-category="digital">
+                <img src="./images/thirdsecond.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal" data-category="coaching">
+                <img src="./images/thirdthird.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <!-- Duplicate as needed for other images -->
+            <div class="case-card reveal active-card" data-category="coaching">
+                <img src="./images/firstsecond.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+            <div class="case-card reveal" data-category="digital">
+                <img src="./images/firstthird.png" alt="Case">
+                <div class="card-body">
+                    <h3>Lorem Ipsum is</h3>
+                    <p>Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+                    <button class="btn-dark">Read More</button>
+                </div>
+            </div>
+        </div>
+         <div class="load-more-wrapper">
+                <button class="btn-load-more btn-yellow" id="loadMoreBtn">
+                    Load More
+                </button>
+            </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials reveal">
+        <div class="container center">
+            <h2 class="section-title">Our <span>Testimonials</span></h2>
+
+            <div class="avatar-strip">
+                <img src="./images/michealchen.png" class="side-face small" alt="park">
+                <img src="./images/Ellipse 36.png" class="side-face med" alt="park">
+                <div class="main-face-wrap">
+                    <div class="main-face-wrap-small">
+                        <img src="./images/jennywilson.png" class="main-face" alt="park">
+                        <div class="quote-tag"><img src="./images/quote.png" alt="quote" srcset=""></div>
+                    </div>
+                </div>
+                <img src="./images/davidpark.png" class="side-face med" alt="park">
+                <img src="./images/emanuelroberts.png" class="side-face small" alt="park">
+            </div>
+
+            <p class="quote-text">"Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
+                Ipsum has been the industry's standard dummy text ever since the 1500s."</p>
+            <h4 class="author">Jenny Wilson | <span>Digital Agency</span></h4>
+
+            <div class="dots-container">
+                <span class="nav-dot"></span>
+                <span class="nav-dot active"></span>
+                <span class="nav-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="reveal">
+        <div class="logo"><img src="./images/logo.png" alt=""></div>
+        <div class="footer-links">
+            <a href="#">Home</a><a href="#">Solutions</a><a href="#">Cases</a><a href="#">About Us</a><a
+                href="#">Blog</a>
+        </div>
+        <div class="socials">
+            <img src="./images/facebook.png" alt="" srcset="">
+            <img src="./images/twitter.png" alt="" srcset="">
+            <img src="./images/youtube.png" alt="" srcset="">
+            <img src="./images/linkedin.png" alt="" srcset="">
+            <img src="./images/pinterest.png" alt="" srcset="">
+        </div>
+        <p class="copy">© 2025 THEFIRM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="cases.js"></script>
+</body>
+
+</html>
